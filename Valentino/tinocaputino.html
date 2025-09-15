@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="cssdomago.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tino Caputino</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="cabecalho">Tino Minecraftino</div>
+        </nav>
+    </header>
+
+    <!-- áudio escondido, ainda funcional -->
+    <audio class="musiquinha" id="player">
+        <source src="C418 - Minecraft - Minecraft Volume Alpha [qq-RGFyaq0U].mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- botão customizado no mesmo local -->
+    <button id="playPauseBtn">▶</button>
+
+    <div class="valentino">
+        <div class="imgcontainer">
+            <img src="tinodominengrita.png" alt="Tino minecraftiano">
+        </div>
+        <div>
+            <h2>Lore:</h2>
+            <p>Nascido na Suíça, ele viu sua vida mudar aos 12 anos, quando se mudou com a família para o Brasil. A
+                adaptação a um novo país, idioma e cultura exigiu resiliência — e foi justamente nesse processo de
+                reinvenção que um novo interesse floresceu: a programação.
+
+                Ainda adolescente, começou seus primeiros contatos com tecnologia, criando pequenos projetos e
+                explorando linguagens de programação de forma autodidata. Essa curiosidade virou paixão, e a paixão se
+                transformou em carreira. Ao longo dos anos, aprofundou-se em diferentes áreas de desenvolvimento até
+                encontrar no DevOps seu verdadeiro território: o equilíbrio entre código, infraestrutura e pessoas.
+
+                Aos 29 anos, após uma trajetória marcada por disciplina e aprendizado constante, ele atua como DevOps
+                Sênior em uma multinacional com sede na Suíça e filiais no Brasil e em Portugal. Hoje, é responsável por
+                liderar práticas modernas de automação, integração contínua e cultura de colaboração, conectando times
+                distribuídos em diferentes países e ajudando a impulsionar a transformação digital da empresa.
+
+                Sua história é a prova de que diferentes culturas e experiências de vida podem ser catalisadores para
+                uma carreira sólida em tecnologia — e que a busca pelo conhecimento nunca para.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <img src="footerdomonkey.webp" alt="animation">
+        </div>
+    </footer>
+
+    <script>
+        const player = document.getElementById("player");
+        const btn = document.getElementById("playPauseBtn");
+
+        btn.addEventListener("click", () => {
+            if (player.paused) {
+                player.play();
+                btn.textContent = "⏸"; // muda para pause
+            } else {
+                player.pause();
+                btn.textContent = "▶"; // volta para play
+            }
+        });
+    </script>
+</body>
+
+</html>
